@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\actividad_1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:actividad_1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\data\\utils\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:data\\utils\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\data\\implementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:data\\implementation\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\data\\implementation\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:data\\implementation\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\service\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:service\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\domain\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:domain\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\data\\interface\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:data\\interface\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\data\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:data\\interface\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\domain\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:domain\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|c:\\users\\rafac\\onedrive\\documentos\\visual studio 2022\\clases\\programacion 2\\actividad_1\\domain\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF88F2C-D7EC-4EB8-9CFD-C34BEF512522}|Actividad_1.csproj|solutionrelative:domain\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\Product.cs",
+              "RelativeToolTip": "Domain\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:22:19.561Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Actividad_1",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Actividad_1.csproj",
+              "RelativeDocumentMoniker": "Actividad_1.csproj",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Actividad_1.csproj",
+              "RelativeToolTip": "Actividad_1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T02:57:28.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Implementation\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Implementation\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Implementation\\ProductRepository.cs",
+              "RelativeToolTip": "Data\\Implementation\\ProductRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:58:31.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-03T02:57:36.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\ProductService.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Service\\ProductService.cs",
+              "RelativeToolTip": "Service\\ProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:59:54.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Utils\\DataHelper.cs",
+              "RelativeDocumentMoniker": "Data\\Utils\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Utils\\DataHelper.cs",
+              "RelativeToolTip": "Data\\Utils\\DataHelper.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAIAwwCsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T02:48:22.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T02:47:39.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Implementation\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Implementation\\InvoiceRepository.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Implementation\\InvoiceRepository.cs",
+              "RelativeToolTip": "Data\\Implementation\\InvoiceRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:02:38.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Interface\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Interface\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Interface\\IProductRepository.cs",
+              "RelativeToolTip": "Data\\Interface\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:55:41.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InvoiceDetail.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\InvoiceDetail.cs",
+              "RelativeDocumentMoniker": "Domain\\InvoiceDetail.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\InvoiceDetail.cs",
+              "RelativeToolTip": "Domain\\InvoiceDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:22:52.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Service\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "Service\\InvoiceService.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Service\\InvoiceService.cs",
+              "RelativeToolTip": "Service\\InvoiceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:00:14.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IInvoiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Interface\\IInvoiceRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Interface\\IInvoiceRepository.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Data\\Interface\\IInvoiceRepository.cs",
+              "RelativeToolTip": "Data\\Interface\\IInvoiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:15:24.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\Invoice.cs",
+              "RelativeDocumentMoniker": "Domain\\Invoice.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\Invoice.cs",
+              "RelativeToolTip": "Domain\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:20:07.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "Domain\\PaymentMethod.cs",
+              "ToolTip": "C:\\Users\\rafac\\OneDrive\\Documentos\\Visual Studio 2022\\Clases\\Programacion 2\\Actividad_1\\Domain\\PaymentMethod.cs",
+              "RelativeToolTip": "Domain\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T03:20:28.249Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
